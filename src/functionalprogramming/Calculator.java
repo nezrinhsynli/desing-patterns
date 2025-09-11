@@ -1,4 +1,4 @@
-package functionalInterface;
+package functionalprogramming;
 
 @FunctionalInterface
 public interface Calculator {

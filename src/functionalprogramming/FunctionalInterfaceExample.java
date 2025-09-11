@@ -1,4 +1,4 @@
-package functionalInterface;
+package functionalprogramming;
 
 public class FunctionalInterfaceExample {
 
